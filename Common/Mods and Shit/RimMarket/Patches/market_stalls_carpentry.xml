@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Market stalls needs Carpentry when Progression: Furniture or ProgressionLESS: Furniture provides it -->
+  <!-- Market stalls needs Ferny_Column: Carpentry in ProgressionLESS: Furniture, Column in Progression: Furniture -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Column"]</xpath>
     <match Class="PatchOperationConditional">

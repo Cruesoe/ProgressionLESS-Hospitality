@@ -4,7 +4,7 @@
     <xpath>Defs/ThingDef[@Name="HC_SlotMachineBase"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
-        <li>MicroelectronicsBasics</li>
+        <li>Electricity</li>
       </researchPrerequisites>
     </value>
   </Operation>
